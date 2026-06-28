@@ -36,18 +36,23 @@ OpenGL ile geliştirilmiş, gerçek zamanlı 3D sanal müze uygulaması. Dört o
 - CMake ≥ 3.20
 - Ninja
 
-### 1. MSYS2 Bağımlılıklarını Kur
+### 1. Adım: Bağımlılıkları Kur
 
-MSYS2 UCRT64 terminalinde:
+MSYS2 UCRT64 terminalinde tek komutla tüm bağımlılıkları kur:
 
 ```bash
-pacman -S mingw-w64-ucrt-x86_64-cmake \
-          mingw-w64-ucrt-x86_64-ninja \
-          mingw-w64-ucrt-x86_64-glfw \
-          mingw-w64-ucrt-x86_64-glew \
-          mingw-w64-ucrt-x86_64-glm \
-          mingw-w64-ucrt-x86_64-stb
+pacman -S mingw-w64-x86_64-cmake mingw-w64-x86_64-glfw mingw-w64-x86_64-glm mingw-w64-x86_64-glew mingw-w64-x86_64-stb
 ```
+
+> **Not:** UCRT64 ortamı kullanıyorsan `x86_64` yerine `ucrt-x86_64` öneki de kullanılabilir:
+> ```bash
+> pacman -S mingw-w64-ucrt-x86_64-cmake \
+>           mingw-w64-ucrt-x86_64-ninja \
+>           mingw-w64-ucrt-x86_64-glfw \
+>           mingw-w64-ucrt-x86_64-glew \
+>           mingw-w64-ucrt-x86_64-glm \
+>           mingw-w64-ucrt-x86_64-stb
+> ```
 
 ### 2. Projeyi Derle
 
