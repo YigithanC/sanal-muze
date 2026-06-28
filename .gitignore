@@ -1,0 +1,29 @@
+# Derleme çıktısı
+build/
+
+# Çalıştırılabilirler
+*.exe
+
+# CMake geçici dosyaları
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Statik kütüphaneler
+*.a
+*.lib
+
+# Object dosyaları
+*.o
+*.obj
+
+# IDE / editör
+.vscode/
+.vs/
+*.user
