@@ -398,7 +398,7 @@ int main(){
         processInput(win);
         // Kapı bölgesi: yarı-oda merkezinde, |v| ∈ [3.5, 6.5]
         auto inDoor=[](float v){float a=fabsf(v);return a>3.5f&&a<6.5f;};
-        constexpr float WF=0.10f;
+        constexpr float WF=0.30f;  // duvar yarı-kalınlığı(0.075) + near-clip(0.10) + margin
         // Z duvarı (z=0): x kapı bölgesinde değilse z geçişini durdur
         if(!inDoor(camera.Position.x)){
             if(prevZ>=0.f) camera.Position.z=std::max(camera.Position.z, WF);
